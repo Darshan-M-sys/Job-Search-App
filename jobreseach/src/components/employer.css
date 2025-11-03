@@ -1,0 +1,122 @@
+/* General Layout */
+.employer-page {
+
+  font-family: "Poppins", sans-serif;
+  color: #1e293b;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.back-btn {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+ 
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+.back-btn:hover {
+  background-color: #cbd5e1;
+}
+.back-btn-icon {
+  color: #1e293b;
+  font-size: 18px;
+}
+
+/* Header Section */
+.employer-header {
+  text-align: center;
+  margin-top: 80px;
+}
+.employer-logo {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+}
+.employer-header h1 {
+  font-size: 32px;
+  color: #0f172a;
+  margin-top: 10px;
+}
+.highlight {
+  color: #2563eb;
+}
+.subtitle {
+  font-size: 18px;
+  color: #475569;
+  margin-top: 5px;
+}
+
+/* Quote Section */
+.quote-section {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: #ffffff;
+  text-align: center;
+  padding: 60px 20px;
+  margin: 50px 0;
+  border-radius: 20px;
+  width: 85%;
+  max-width: 800px;
+  box-shadow: 0 10px 20px rgba(37, 99, 235, 0.2);
+}
+.quote {
+  font-size: 24px;
+  line-height: 1.5;
+  font-weight: 500;
+}
+.quote-author {
+  margin-top: 15px;
+  font-style: italic;
+  font-size: 16px;
+  color: #e0e7ff;
+}
+
+/* Employer Info Section */
+.employer-info {
+  max-width: 800px;
+  text-align: center;
+  margin: 0 auto 50px auto;
+  padding: 0 20px;
+}
+.employer-info h2 {
+  font-size: 26px;
+  margin-bottom: 15px;
+  color: #1e3a8a;
+}
+.employer-info p {
+  font-size: 16px;
+  color: #475569;
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+.employer-btn {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: 0.3s ease;
+}
+.employer-btn:hover {
+  background-color: #1e40af;
+}
+
+/* Footer */
+.employer-footer {
+  background-color: #1e293b;
+  color: #cbd5e1;
+  text-align: center;
+  width: 100%;
+  padding: 20px;
+  margin-top: auto;
+}

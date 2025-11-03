@@ -1,0 +1,80 @@
+.partner-api-employer-container{
+  margin: 20px;
+  text-align: center;
+}
+.partner-api-employer-container h1{
+  border-bottom: 1px solid blue;
+  border-radius: 10px;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  color: blue;
+}
+
+.search input{
+  width:800px;
+}
+.search button{
+  margin-top: 1px;
+}
+
+.partner-api-employer-container p{
+  font-size: 15px;
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  font-weight: 600;
+  margin-top: 5px;
+  text-indent: 50px;
+ 
+}
+
+.p-employer-container{
+  margin: 10px;
+  padding: 10px;
+  
+}
+.p-employer-container h1{
+  color: blueviolet;
+  font-family: fantasy;
+  font-style: italic;
+}
+.p-employer-card{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  align-items: center;
+  gap: 20px;
+}
+.employer-data-container{
+  display: flex;
+  align-items: center;
+  border-radius: 10px;
+  background-color: rgb(239, 245, 250);
+  gap: 20px;
+  border:1px solid gainsboro;
+}
+
+.employer-data-container img{
+  width:100px;
+  height: 100px;
+  border-radius: 10px;
+}
+
+@media screen and (max-width:600px) {
+  .partner-api-employer-container{
+    margin: 1px;
+  }
+  .search{
+    margin-bottom: 20px;
+  }
+  .search input{
+  width:200px;
+  padding: 6px;
+  padding-left:20px ;
+}
+.search button{
+width: 80px;
+margin-top: -1px;
+border-radius: 5px;
+}
+  .p-employer-card{
+    grid-template-columns: repeat(1,1fr);
+    gap:30px;
+  }
+}

@@ -1,0 +1,132 @@
+.register-container{
+  margin: 10px 20%;
+background: rgba(245, 245, 245, 0);
+  border-radius: 20px;
+  box-shadow: 1px 1px  10px blue;
+  text-align: center;
+}
+.register-header{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap:10px;
+}
+.register-header img{
+  width:100px;
+  height:100px;
+}
+.register-header h1{
+  font-size: 40px;
+
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  font-style: italic;
+}
+.job-scope{
+  background: linear-gradient(20deg, rgb(9, 9, 116),rgb(116, 116, 228),rgba(5, 5, 76, 0.497),rgba(29, 29, 240, 0.733));
+  padding:10px;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.register-text{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  border-bottom: 2px solid rgb(216, 9, 9);
+  border-radius: 10px;
+  margin: 10px;
+  font-size: 30px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color: rgb(0, 4, 255);
+}
+.register-text span{
+position: absolute;
+left:10px;
+top:-8px;
+margin: 10px;
+color: black;
+}
+.register-inputs-container{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin:0 20% ;
+  position: relative;
+margin-top: 30px;
+}
+.register-inputs-container input{
+  font-size: 25px;
+  padding: 10px;
+border-radius: 25px;
+outline: none;
+border: 1px solid gainsboro;
+background-color:rgba(255, 255, 255, 0.934);
+filter: drop-shadow(0px 0px 2px blue);
+}
+.register-inputs-container input:focus{
+  filter: drop-shadow(0px 0px 5px rgb(202, 7, 202));
+}
+
+.register-icons{
+position: relative;
+}
+.icons{
+  position: absolute;
+  font-size: 20px;
+  right:10px;
+  top:-56px;
+}
+.register-btn{
+  background: linear-gradient(100deg,rgb(195, 0, 255),rgb(170, 0, 255),rgb(204, 0, 255),rgb(141, 33, 145));
+  margin-bottom: 10px;
+  padding: 10px;
+  font-size: 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  border: 1px solid gainsboro;
+  filter:  drop-shadow(1px 1px 5px  rgb(187, 0, 255));
+  transition: all 0.3s ease;
+  color: aliceblue;
+}
+.register-btn:hover{
+    background: linear-gradient(100deg,rgb(76, 9, 96),rgb(198, 19, 171),rgb(146, 10, 180),rgb(188, 18, 194));
+}
+.action{
+  margin-bottom: 20px;
+  color: black;
+  font-weight: 600;
+}.have-an-act{
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+p span{
+  color: blue;
+}
+@media screen and (max-width:600px) {
+  .register-container{
+    margin: 5px;
+    border-radius: 10px;
+  }
+  .register-header img{
+    width: 70px;
+    height: 70px;
+  }
+  .register-header h1{
+    font-size: 15px;
+  }
+  .register-inputs-container input{
+    margin: 2px;
+     font-size:15px ;
+  }
+  .register-inputs-container{
+    margin: 0px 10px;
+    gap:5px
+  }
+  .icons{
+    top: -35px;
+    font-size:15px;
+  }
+  .register-btn{
+    font-size: 15px;
+  }
+}

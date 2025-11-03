@@ -1,0 +1,177 @@
+header{
+  width:100%;
+  border-bottom: 1px solid gainsboro;
+  box-shadow: 0px 0px 5px;
+  position: fixed;
+  width: 100%;
+  top: 0px;
+  z-index: 999;
+  background-color: aliceblue;
+}
+a{
+  text-decoration: none;
+  color: back;
+}
+.header-container{
+padding: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap:30px;
+}
+.dark-light{
+  position: relative;
+}
+.dark-light-icon{
+  position: absolute;
+  right:7px;
+  top:-25px;
+  cursor: pointer;
+}
+.com-logo{
+ flex:1;
+}
+.com-logo img{
+   width:50px;
+  height:50px;
+  border-radius: 10px;
+}
+.menu{
+  padding: 10px;
+  
+}
+.menu-icon{
+  font-size: 30px;
+  cursor: pointer;
+}
+.signup-header-container,.login-header-container{
+  display: flex;
+  align-items: center;
+  padding:3px 10px;
+  font-size: 20px;
+  border-radius: 20px;
+  border: 2px solid rgba(234, 214, 214, 0.733);
+  font-family: Arial, Helvetica, sans-serif;
+  transition: all 0.3s ease;
+  background: linear-gradient(100deg,rgba(131, 13, 195, 0.323),rgb(242, 0, 255),rgb(255, 0, 221),rgb(232, 8, 206));
+   filter:drop-shadow(0px 0px 6px rgb(183, 0, 255))
+}
+.signup-header-container:hover,.login-header-container:hover{
+  background:linear-gradient(20deg,rgb(40, 243, 14),rgb(106, 228, 58),rgb(117, 220, 7));
+  box-shadow: 1px 1px 10px rgb(20, 4, 239);
+  color:white;
+}
+h5{
+  color: black;
+}
+.post-job-header-container{
+  color: black;
+  position: relative;
+  cursor: pointer;
+  transition:all 0s ease-in-out;
+  padding: 3px;
+}
+.post-job-header-container::after{
+  content: "▼";
+  position: absolute;
+  transform: translateX(40px);
+  top: 30px;
+  color: blue;
+  visibility: hidden;
+  transition: all 0.1s ease-in-out;
+}
+.post-job-header-container p{
+  position: absolute;
+  top:50px;
+ 
+  left:20px;
+  padding:3px 7px;
+  background-color: rgb(0, 38, 255);
+  display: flex;
+  border-radius: 7px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: aliceblue;
+  filter: drop-shadow(0px 0px 5px blue);
+  visibility: hidden;
+  transition: all 0.1s ease-in-out;
+}
+.post-job-header-container:hover.post-job-header-container::after,.post-job-header-container:hover.post-job-header-container p{
+  visibility: visible;
+}
+.post-job-header-container:active{
+border-bottom: 1px solid blue;
+}
+.menu-list{
+background: rgba(48, 11, 213, 0.873);
+color:aliceblue;
+  position: absolute;
+  top:70px;
+  left:-205px;
+  margin-left:0;
+  height: 100vh;
+  padding: 20px;
+  overflow-y: scroll;
+  box-shadow: 0px 0px 6px ;
+
+  transition: all 0.3s ease-in-out;
+}
+ .menu-list h1:hover{
+  background: linear-gradient(100deg,rgba(131, 13, 195, 0.323),rgb(242, 0, 255),rgb(255, 0, 221),rgb(232, 8, 206));
+   filter:drop-shadow(0px 0px 6px rgb(183, 0, 255));
+  }
+
+.e-help{
+  display: none;
+}
+    .menu-list h1{
+    font-size: 25px;
+    font-family:'Times New Roman', Times, serif;
+    font-weight: 500;
+    padding: 5px 9px;
+    transition: all 0.3s ease-in-out;
+    border-radius: 4px;
+    margin-top: 1px;
+    color: aliceblue;
+  }
+
+@media screen and (max-width:600px) {
+.hidden{
+  display: none;
+}
+.e-help{
+  display: block;
+}
+.post-job-header-container{
+  font-size: 10px;
+}
+  .header-container{
+    gap:10px
+  }
+  .signup-header-container,.login-header-container{
+    font-size: 15px;
+   
+  }
+   .signup-header-container{
+ margin-right: 10px;
+   }
+  .menu-icon{
+    font-size: 20px;
+  }
+  .menu-list{
+    top:65px;
+padding: 5px 15px;
+  }
+  .menu-list h1{
+    font-size: 20px;
+    font-family:'Times New Roman', Times, serif;
+    font-weight: 500;
+    padding: 5px 9px;
+    transition: all 0.3s ease-in-out;
+    border-radius: 4px;
+    margin-top: 1px;
+  }
+  .menu-list h1:hover{
+  background: linear-gradient(100deg,rgba(131, 13, 195, 0.323),rgb(242, 0, 255),rgb(255, 0, 221),rgb(232, 8, 206));
+   filter:drop-shadow(0px 0px 6px rgb(183, 0, 255));
+  }
+}

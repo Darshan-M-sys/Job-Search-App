@@ -1,0 +1,334 @@
+.Profile-container{
+  text-align: center;
+  margin: 0 10%;
+  padding:20px;
+ 
+}
+.profile-header{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.profile-header img{
+  width:150px;
+  height:150px;
+  padding:10px;
+}
+.span{
+  background: linear-gradient(200deg,rgb(5, 5, 93),rgba(0, 0, 255, 0.801),rgb(9, 9, 236),blue,rgb(17, 17, 90));
+  padding: 0 10px;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.profile-header h1{
+  font-style: italic;
+  font-size: 50px;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-variant: small-caps;
+  color:black
+}
+.greeting-msg{
+  font-size: 20px;
+  font-weight: 600;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  color: rgb(56, 36, 36);
+}
+
+.choose-msg{
+  font-size: 30px;
+  font-weight: 600;
+  font-family: 'Times New Roman', Times, serif;
+  transition: all 0.3s ease;
+  margin:20px;
+}
+.choose-msg:hover{
+  color: rgb(26, 102, 102);
+}
+.profile-card{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap:10px;
+}
+.profile-seeker-card{
+  border: 1px solid gainsboro;
+  border-radius: 10px;
+background-color: white;
+padding: 10px;
+max-width: 300px;
+transition: all 0.3s ease;
+}
+.profile-seeker-card:hover{
+  filter: drop-shadow(0px 0px 5px rgb(37, 37, 118));
+}
+.profile-seeker-card h1{
+  color: blue;
+  font-style: italic;
+}
+.profile-seeker-card img{
+  width:200px;
+  height:200px;
+}
+.profile-seeker-card p{
+  font-size: 10px;
+  font-family:Arial, Helvetica, sans-serif;
+  line-height: 14px;
+  font-weight: 600;
+}
+.profile-seeker-card button{
+  font-size: 20px;
+  padding: 5px;
+  font-weight: 900;
+  color: aliceblue;
+  background: linear-gradient(100deg,rgb(195, 0, 255),rgb(255, 0, 221),rgb(255, 0, 230),rgb(128, 0, 255));
+  border-radius: 10px;
+  margin: 10px;
+  cursor: pointer;
+  border: 1px solid gainsboro;
+  transition: all 0.3s ease;
+}
+.profile-seeker-card button:hover{
+   background: linear-gradient(100deg,rgb(255, 0, 225),rgb(179, 0, 255),rgb(198, 18, 222),rgb(134, 37, 132));
+   filter: drop-shadow(0px 0px 5px rgb(212, 17, 226));
+}
+
+/* seeker Profile */
+.back-btn{
+  position: relative;
+}
+.back-btn-icon{
+  position: absolute;
+  left:1px;
+  font-size: 30px;
+  color: white;
+  top:10px;
+}
+.seeker-profile-container{
+  background: linear-gradient(100deg , rgb(163, 51, 215),rgb(195, 26, 198),rgb(151, 19, 181),rgb(124, 9
+  , 231));
+  margin: 0 10%;
+  text-align: center;
+}
+.create-profile-title{
+  font-size: 20px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color: white;
+  border-bottom: 1px solid;
+}
+.seeker-profile-inputs-container{
+margin: 10px;
+}
+.seeker-profile-inputs-container label{
+   font-size: 20px;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-weight: 700;
+}
+.seeker-profile-inputs-container label,.seeker-profile-inputs-container input{
+  display: block;
+}
+.profile-image{
+  position: relative;
+}
+.profile-image label{
+  font-size: 20px;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-weight: 700;
+}
+.profile-image img{
+width:300px;
+margin-top: 10px;
+height:300px;
+border-radius: 50%;
+border:1px solid gainsboro;
+}
+
+.upload-btn{
+  position: relative;
+}
+.upload-icon{
+  position: absolute;
+  top:-200px;
+  right:48%;
+}
+.f-l-inputs-container{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.f-l-inputs-container input{
+ font-size: 25px;
+ padding:5px;
+ margin: 0;
+ border-radius: 10px;
+outline:none;
+background-color: rgba(253, 249, 249, 0.292);
+border:  1px solid gainsboro;
+}
+.single-input{
+display: flex;
+justify-content: center;
+flex-direction: column;
+}
+
+.single-input input,.single-input textarea{
+   font-size: 25px;
+ padding:5px;
+ border-radius: 10px;
+outline:none;
+margin: 10px 10%;
+background-color: rgba(253, 249, 249, 0.292);
+border:  1px solid gainsboro;
+}
+.replay{
+  text-align: center;
+  font-size: 20px;
+}
+.submit{
+  width:200px;
+  margin-bottom: 30px;
+  background-color: aqua;
+  color:white;
+  font-size: 25px;
+  padding: 5px;
+  border-radius: 10px;
+  border:1px solid gainsboro;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  margin-top: 9px;
+  filter:  drop-shadow(0px 0px 4px blue);
+}
+.submit:hover{
+  background:blue;
+    filter:  drop-shadow(0px 0px 4px cyan);
+}
+
+/* seeker profile show*/
+.profile-show{
+  margin: 0 10%;
+
+  padding-bottom: 30px;
+}
+.greet-msg{
+ font-style: italic;
+  padding: 10px;
+  margin: 10px;
+  margin-left: 50px;
+  background: linear-gradient(100deg , rgb(12, 13, 56),rgb(7, 54, 209),rgb(7, 18, 175),rgb(14, 14, 198));
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.profile-show-card{
+  text-align: center;
+  background: #ef1e8a;
+  margin: 10px;
+  padding: 10px;
+  border-radius: 10px;
+}
+.profile-show-card img{
+  width:200px;
+  border-radius: 10px;
+  height:200px;
+  border-radius: 50%;
+  border: 4px solid rgb(200, 0, 255);
+}
+.profile-show-card h1{
+  font-size: 30px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  margin-top: 10px;
+}
+
+.profile-show-card h1 span{
+  color: aqua;
+}
+.profile-show-card p{
+  font-size: 19px;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-weight: 600;
+}
+.profile-show-card h2{
+  color: rgb(48, 61, 57);
+}
+.profile-show-card h3{
+  color: black;
+ text-decoration:underline;
+ text-decoration-color: rgb(18, 18, 119);
+}
+.profile-show-card h6{
+  font-size: 20px;
+  background-color: rgba(0, 255, 255, 0.13);
+}
+
+h4 strong{
+margin-top: 100px;
+  color:white;
+  border: 1px solid gainsboro;
+  padding: 4px 5px;
+  border-radius: 3px;
+
+}
+@media screen and (max-width:600px) {
+  .Profile-container{
+    margin: 2px;
+  }
+  .profile-header{
+    gap:2px;
+  }
+  .profile-header img{
+     width:100px;
+     height:100px;
+     padding:2px;
+  }
+  .profile-header h1{
+    font-size: 20px;
+  }
+  .choose-msg{
+    font-size: 20px;
+    color: blueviolet;
+  }
+  .profile-card{
+    flex-direction: column;
+  }
+  .seeker-profile-container{
+    margin: 0;
+  }
+  .f-l-inputs-container input{
+margin: 2px 20px;
+font-size: 20px;
+  }
+  .f-l-inputs-container{
+        flex-direction: column;
+  }
+  .single-input input{
+    margin: 0;
+    font-size: 20px;
+  }
+  .seeker-profile-container img{
+    width:100px;
+    height: 100px;
+  }
+  .upload-icon{
+    top:-70px;
+    right:80px;
+  }
+  .profile-show{
+    margin: 0;
+  }
+  .profile-show-card img{
+    width:150px;
+    height:150px;
+  }
+  .profile-show-card h1{
+    font-size: 20px;
+  }
+  .profile-show-card h2{
+    font-size: 19px;
+  }
+  .profile-show-card h3{
+    font-size: 18px;
+  }
+  .profile-show-card h4{
+    font-size: 17px;
+  }
+}
